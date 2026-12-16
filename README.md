@@ -120,7 +120,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-yelvsu12138-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yelvsu12138) [![Email](https://img.shields.io/badge/Email-发送邮件-1f6feb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1002285328@qq.com)
 
-<sub>📧 1002285328@qq.com &nbsp;·&nbsp; 🔗 github.com/yelvsu12138</sub>
+<sub>🔗 https://github.com/yelvsu12138&nbsp;·&nbsp; 📧 1002285328@qq.com  </sub>
 
 </div>
 
