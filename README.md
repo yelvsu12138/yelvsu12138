@@ -11,9 +11,9 @@
 
 </p>
 
-![GitHub](https://img.shields.io/badge/GitHub-%40yelvsu12138-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%40yelvsu12138-181717?style=for-the-badge\&logo=github\&logoColor=white) https://github.com/yelvsu12138  
 
-![Email](https://img.shields.io/badge/Email-联系我-1f6feb?style=for-the-badge\&logo=gmail\&logoColor=white)
+![Email](https://img.shields.io/badge/Email-联系我-1f6feb?style=for-the-badge\&logo=gmail\&logoColor=white) 1002285328@qq.com  
 
 </div>
 
@@ -101,11 +101,9 @@
 
 <div align="center">
 
-![GitHub](https://img.shields.io/badge/GitHub-yelvsu12138-181717?style=for-the-badge\&logo=github\&logoColor=white)  
+![GitHub](https://img.shields.io/badge/GitHub-yelvsu12138-181717?style=for-the-badge\&logo=github\&logoColor=white) <https://github.com/yelvsu12138>  
 
-![Email](https://img.shields.io/badge/Email-发送邮件-1f6feb?style=for-the-badge\&logo=gmail\&logoColor=white)  
-
-📧 <1002285328@qq.com> · 🔗 <https://github.com/yelvsu12138>  
+![Email](https://img.shields.io/badge/Email-发送邮件-1f6feb?style=for-the-badge\&logo=gmail\&logoColor=white)<1002285328@qq.com>  
 
 </div>
 
