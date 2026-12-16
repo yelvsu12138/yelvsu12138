@@ -4,10 +4,11 @@
 
 <h1 align="center">Hayley 👋</h1>
 
-<p align="center">  
-  **软件工程专业 · 前端 / 全栈方向**  
-  
-  西南大学 · 热爱 Vue3，正在向全栈进阶 🚀  
+<p align="center">    
+  \*\*软件工程专业 · 前端 / 全栈方向\**  
+
+西南大学 · 热爱 Vue3，正在向全栈进阶 🚀
+
 </p>
 
 ![GitHub](https://img.shields.io/badge/GitHub-%40yelvsu12138-181717?style=for-the-badge\&logo=github\&logoColor=white)
@@ -15,9 +16,6 @@
 ![Email](https://img.shields.io/badge/Email-联系我-1f6feb?style=for-the-badge\&logo=gmail\&logoColor=white)
 
 </div>
-
-  
-
 
 ## 📖 关于我
 
@@ -28,9 +26,6 @@
 - 📚 相信「能讲清楚」才是真的懂——持续写项目、刷算法、做总结
 
 > 我的开源之旅才刚刚开始 🌱，欢迎 Star 和交流！
-
-  
-
 
 ## 🛠️ 技术栈
 
@@ -72,9 +67,6 @@
 
 </div>
 
-  
-
-
 ## 🚀 精选项目
 
 | 项目                                                                      | 简介                                               | 技术栈                                     |
@@ -84,9 +76,6 @@
 | [**SunNotes-Pro**](https://github.com/yelvsu12138/SunNotes-Pro)         | 纯前端在线笔记应用：Markdown 实时预览、标签分类、置顶管理、主题切换、JSON 备份恢复 | Vue3 · TS · Vite                        |
 | [**front-end**](https://github.com/yelvsu12138/front-end)               | 前端开发练习与项目合集                                      | JavaScript                              |
 | [**workbuddy-skills**](https://github.com/yelvsu12138/workbuddy-skills) | WorkBuddy AI 助手技能集合，包含前端简历修改等实用工具                | Python                                  |
-
-  
-
 
 ## 📊 GitHub 数据
 
@@ -102,17 +91,11 @@
 
 </div>
 
-  
-
-
 ## 💬 我正在做
 
 - 🔥 冲刺前端面试：JS 基础 / Vue 原理 / 手写题 / 项目深挖
 - 🧩 LeetCode 按专题刷题（JS 实现）
 - 🏗 打磨作品集项目，补齐工程化与网络 / 浏览器知识体系
-
-  
-
 
 ## 📫 联系我
 
@@ -123,9 +106,6 @@
 ![Email](https://img.shields.io/badge/Email-发送邮件-1f6feb?style=for-the-badge\&logo=gmail\&logoColor=white)
 
 </div>
-
-  
-
 
 <div align="center">
 
