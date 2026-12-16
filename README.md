@@ -5,7 +5,7 @@
 <h1 align="center">Hayley 👋</h1>
 
 <p align="center">  
-  **软件工程专业 · 前端 / 全栈方向**  
+  <strong>软件工程专业 · 前端 / 全栈方向</strong>
   
   西南大学 · 热爱 Vue3，正在向全栈进阶 🚀  
 </p>
@@ -120,7 +120,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-yelvsu12138-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yelvsu12138) [![Email](https://img.shields.io/badge/Email-发送邮件-1f6feb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1002285328@qq.com)
 
-<sub>🔗 https://github.com/yelvsu12138&nbsp;·&nbsp; 📧 1002285328@qq.com  </sub>
+<sub>🔗 https://github.com/yelvsu12138 📧 1002285328@qq.com  </sub>
 
 </div>
 
