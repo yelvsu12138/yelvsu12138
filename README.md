@@ -5,7 +5,7 @@
 <h1 align="center">Hayley 👋</h1>
 
 <p align="center">  
-  **软件工程专业 · 前端 / 全栈方向**  
+  ** 软件工程专业 · 前端 / 全栈方向 **  
   
   西南大学 · 热爱 Vue3，正在向全栈进阶 🚀  
 </p>
@@ -101,7 +101,7 @@
 
 ![Streak Stats](https://streak-stats.demolab.com/?user=yelvsu12138\&theme=tokyonight\&hide_border=false)
 
-![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=yelvsu12138\&theme=tokyonight\&column=6\&no-frame=true\&no-bg=false\&margin-w=6\&margin-h=6)
+![GitHub Trophy](https://trophy.ryglcloud.net/?username=yelvsu12138\&theme=tokyonight\&column=6\&no-frame=true\&no-bg=false\&margin-w=6\&margin-h=6)
 
 </div>
 
